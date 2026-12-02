@@ -1,0 +1,161 @@
+{
+  "name": "立创·黄山派SF32LB52开发板",
+  "owner_uuid": "b0642a6fec79497f873479c68482722e",
+  "creator_uuid": "b0642a6fec79497f873479c68482722e",
+  "created_at": "2026-11-01 22:26:03",
+  "updated_at": "2026-11-01 22:26:03",
+  "modifier_uuid": "b0642a6fec79497f873479c68482722e",
+  "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/182a1e43e7d7426ebcd76a6abebddcfa.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/b338adf48c474a86b4ac5e6c5ccb3f4f.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/dc33b27c9ac243d2ac0b64f5f701dacf.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/c1d5c79009584e458c62ba0fb58bf4db.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/e03ae5f99a884a339808e9582eee383d.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/a460433cb0c1494983f85ecdef525ee1.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/a51f129e418e47b2bb9fd1fc1c38262d.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/b6b8efdface1441abff43093e0446a5e.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/882d316a3f2644cd981cde9e95b0a75d.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/8dcbd2a01c8c42f9b6febaf63e6d97f1.jpg\"><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"https://image.lceda.cn/oshwhub/pullImage/327cca0b85af4029a3f91732a925a80a.jpg\"></p>",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  },
+  "profile": {
+    "boards": {
+      "5dd2efec0d577c19": {
+        "uuid": "5dd2efec0d577c19",
+        "title": "黄山派核心板",
+        "zIndex": 1
+      },
+      "a090dd31d77bb00a": {
+        "uuid": "a090dd31d77bb00a",
+        "title": "LCD屏幕板",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "00a4a06a059748429e24e2fce98b7e59": {
+        "uuid": "00a4a06a059748429e24e2fce98b7e59",
+        "name": "黄山派LCD屏幕板_SCH_V1.1",
+        "board": "a090dd31d77bb00a",
+        "version": "1749455486000",
+        "updateTime": 1749455486000
+      },
+      "74c23889dd4a4c868dd5f02f2174e9ff": {
+        "uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "name": "黄山派核心板_SCH_V1.2",
+        "board": "5dd2efec0d577c19",
+        "version": "1793543775055",
+        "updateTime": 1793543775055
+      }
+    },
+    "sheets": {
+      "fe6cb0d1409d41f39afd01c7c33b8b4d": {
+        "uuid": "fe6cb0d1409d41f39afd01c7c33b8b4d",
+        "title": "P1",
+        "schematic_uuid": "00a4a06a059748429e24e2fce98b7e59",
+        "zIndex": 1,
+        "version": "1749455486000",
+        "updateTime": 1749455486000
+      },
+      "6ac946b80d4a46cd95cf30eea665dd64": {
+        "uuid": "6ac946b80d4a46cd95cf30eea665dd64",
+        "title": "AUDIO",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 6,
+        "version": "1749450505000",
+        "updateTime": 1749450505000
+      },
+      "ab761dbb5f054123a646313f3c448515": {
+        "uuid": "ab761dbb5f054123a646313f3c448515",
+        "title": "DEBUG",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 3,
+        "version": "1749450505000",
+        "updateTime": 1749450505000
+      },
+      "df0f6a0190f84ccebd23057a92f3371a": {
+        "uuid": "df0f6a0190f84ccebd23057a92f3371a",
+        "title": "GPIO",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 7,
+        "version": "1749452241000",
+        "updateTime": 1749452241000
+      },
+      "e6c43266051a455aa4dc2e5d8f2d1efb": {
+        "uuid": "e6c43266051a455aa4dc2e5d8f2d1efb",
+        "title": "LCM_QSPI AND TP",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 4,
+        "version": "1793543775055",
+        "updateTime": 1793543775055
+      },
+      "658816e55d3f491a917aa23fadd7db18": {
+        "uuid": "658816e55d3f491a917aa23fadd7db18",
+        "title": "MicroSD_Card",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 5,
+        "version": "1749450505000",
+        "updateTime": 1749450505000
+      },
+      "26943a05a9cd41bfb64a5086833b93b9": {
+        "uuid": "26943a05a9cd41bfb64a5086833b93b9",
+        "title": "POWER",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 2,
+        "version": "1749451781000",
+        "updateTime": 1749451781000
+      },
+      "c678dfb8afa4456f9d840e62530c031e": {
+        "uuid": "c678dfb8afa4456f9d840e62530c031e",
+        "title": "Sensor",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 8,
+        "version": "1749452241000",
+        "updateTime": 1749452241000
+      },
+      "70a8629edbc749ae8366e4925de6189b": {
+        "uuid": "70a8629edbc749ae8366e4925de6189b",
+        "title": "SF32LB52-MOD-1",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 1,
+        "version": "1750903338000",
+        "updateTime": 1750903338000
+      },
+      "a5cdc05a37f74e379837457023b5951f": {
+        "uuid": "a5cdc05a37f74e379837457023b5951f",
+        "title": "立创黄山派简介",
+        "schematic_uuid": "74c23889dd4a4c868dd5f02f2174e9ff",
+        "zIndex": 9,
+        "version": "1749461845000",
+        "updateTime": 1749461845000
+      }
+    },
+    "pcbs": {
+      "20c5c935907b4298bda541102de13864": {
+        "uuid": "20c5c935907b4298bda541102de13864",
+        "title": "黄山派LCD屏幕板_PCB_V1.1",
+        "board": "a090dd31d77bb00a",
+        "parent_uuid": "",
+        "version": "1749455542000",
+        "updateTime": 1749455542000
+      },
+      "04e74a51c86849dfb685c3ab1ba7e553": {
+        "uuid": "04e74a51c86849dfb685c3ab1ba7e553",
+        "title": "黄山派核心板_PCB_V1.2",
+        "board": "5dd2efec0d577c19",
+        "parent_uuid": "",
+        "version": "1793543773723",
+        "updateTime": 1793543773723
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "b0642a6fec79497f873479c68482722e"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}
